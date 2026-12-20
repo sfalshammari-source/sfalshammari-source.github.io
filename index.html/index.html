@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sadeen Alshammari - Portfolio</title>
+  <meta name="description" content="Portfolio of Sadeen Alshammari, Computer Science student aiming for AI research.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-content">
+    <a href="#home" class="logo">Sadeen</a>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section id="home" class="hero">
+  <div class="hero-content">
+    <h1>Hi, I&rsquo;m Sadeen Alshammari</h1>
+    <p class="tagline">Computer Science student | Future AI researcher</p>
+    <p class="intro">I&rsquo;m curious about how machines learn, and I want to spend my career finding better ways to teach them.</p>
+    <div class="hero-buttons">
+      <a href="#projects" class="btn btn-primary">View my work</a>
+      <a href="#contact" class="btn btn-secondary">Contact me</a>
+    </div>
+  </div>
+  <div class="hero-image">
+    <img src="images/profile.jpg" alt="Sadeen Alshammari" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'avatar-fallback',textContent:'SA'}))">
+  </div>
+</section>
+
+<section id="about" class="about">
+  <h2 class="section-title">About me</h2>
+  <div class="about-content">
+    <div class="about-text">
+      <p>I&rsquo;m a junior Computer Science student in Jeddah, Saudi Arabia. My main interest is artificial intelligence, especially machine learning and natural language processing.</p>
+      <p>I got hooked on tech by asking how apps seem to &ldquo;understand&rdquo; us. Since then I&rsquo;ve been learning the math and programming behind it, with the goal of becoming an AI researcher.</p>
+      <p>Outside of class I&rsquo;m exploring research papers, building small experiments, and learning something new every week.</p>
+    </div>
+    <div class="about-info">
+      <div class="info-item"><i class="fas fa-graduation-cap"></i><span>BSc Computer Science, Junior year</span></div>
+      <div class="info-item"><i class="fas fa-map-marker-alt"></i><span>Jeddah, Saudi Arabia</span></div>
+      <div class="info-item"><i class="fas fa-brain"></i><span>Machine learning, NLP, data science</span></div>
+      <div class="info-item"><i class="fas fa-book-open"></i><span>Reading AI research papers</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="skills">
+  <h2 class="section-title">My skills</h2>
+  <div class="skills-container">
+    <div class="skill-category">
+      <h3><i class="fas fa-code"></i> Programming languages</h3>
+      <div class="skill-tags">
+        <span class="skill-tag">Python</span><span class="skill-tag">Java</span><span class="skill-tag">C++</span><span class="skill-tag">SQL</span>
+      </div>
+    </div>
+    <div class="skill-category">
+      <h3><i class="fas fa-robot"></i> AI and data</h3>
+      <div class="skill-tags">
+        <span class="skill-tag">Machine learning basics</span><span class="skill-tag">NumPy</span><span class="skill-tag">pandas</span><span class="skill-tag">scikit-learn</span><span class="skill-tag">Linear algebra</span><span class="skill-tag">Statistics</span>
+      </div>
+    </div>
+    <div class="skill-category">
+      <h3><i class="fas fa-screwdriver-wrench"></i> Tools</h3>
+      <div class="skill-tags">
+        <span class="skill-tag">Git</span><span class="skill-tag">GitHub</span><span class="skill-tag">VS Code</span><span class="skill-tag">HTML5</span><span class="skill-tag">CSS3</span><span class="skill-tag">Jupyter</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="projects">
+  <h2 class="section-title">My projects</h2>
+  <div class="projects-grid">
+    <div class="project-card">
+      <div class="project-banner"><i class="fas fa-globe"></i></div>
+      <div class="project-info">
+        <h3>This portfolio website</h3>
+        <p>A responsive personal site built with HTML, CSS, and JavaScript, hosted free on GitHub Pages.</p>
+        <div class="project-tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        <div class="project-links">
+          <a href="https://github.com/sfalshammari-source/sfalshammari-source.github.io"><i class="fab fa-github"></i> Code</a>
+        </div>
+      </div>
+    </div>
+    <div class="project-card">
+      <div class="project-banner"><i class="fas fa-comments"></i></div>
+      <div class="project-info">
+        <span class="status">In progress</span>
+        <h3>Text sentiment classifier</h3>
+        <p>Training a model to tell whether a review is positive or negative, as my first hands-on NLP project.</p>
+        <div class="project-tech"><span>Python</span><span>scikit-learn</span></div>
+      </div>
+    </div>
+    <div class="project-card">
+      <div class="project-banner"><i class="fas fa-chart-line"></i></div>
+      <div class="project-info">
+        <span class="status">Planned</span>
+        <h3>Data analysis notebook</h3>
+        <p>Exploring a public dataset with pandas and charts to practice cleaning data and finding patterns.</p>
+        <div class="project-tech"><span>Python</span><span>pandas</span><span>Jupyter</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2 class="section-title">Get in touch</h2>
+  <div class="contact-content">
+    <p>I&rsquo;m looking for internships, research opportunities, and people to learn with.</p>
+    <div class="contact-methods">
+      <a href="mailto:sadeenfahad39@gmail.com" class="contact-item"><i class="fas fa-envelope"></i><span>sadeenfahad39@gmail.com</span></a>
+      <a href="https://github.com/sfalshammari-source" class="contact-item"><i class="fab fa-github"></i><span>GitHub</span></a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>&copy; 2026 Sadeen Alshammari. All rights reserved.</p>
+  <div class="social-links">
+    <a href="https://github.com/sfalshammari-source" aria-label="GitHub"><i class="fab fa-github"></i></a>
+    <a href="mailto:sadeenfahad39@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
