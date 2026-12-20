@@ -60,6 +60,21 @@
   .info-item { display: flex; align-items: center; gap: 0.9rem; }
   .info-item i { width: 2.4rem; height: 2.4rem; display: grid; place-items: center; border-radius: 50%; background: var(--gradient); color: white; flex-shrink: 0; }
   
+  /* Education */
+  .education { background: #fffaf7; }
+  .timeline { max-width: 800px; margin: 0 auto 3rem; border-left: 4px solid var(--pink); padding-left: 2rem; display: grid; gap: 2rem; }
+  .edu-item { position: relative; }
+  .edu-item::before { content: ''; position: absolute; left: calc(-2rem - 12px); top: 0.45rem; width: 20px; height: 20px; border-radius: 50%; background: var(--gradient); border: 4px solid white; box-shadow: var(--shadow); }
+  .edu-item h3 { font-size: 1.25rem; }
+  .edu-school { font-weight: 500; color: var(--pink-dark); }
+  .edu-date { color: var(--text-light); font-size: 0.9rem; }
+  .courses-title { text-align: center; font-size: 1.5rem; margin-bottom: 1.5rem; color: var(--pink-dark); }
+  .courses-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; max-width: 1100px; margin: 0 auto; }
+  .course { background: var(--gradient-soft); border-radius: 14px; padding: 1rem 1.2rem; display: flex; flex-direction: column; border-left: 5px solid var(--orange); }
+  .course span { font-weight: 600; }
+  .course small { color: var(--text-light); }
+  .section-intro { max-width: 700px; margin: -1.5rem auto 3rem; text-align: center; color: var(--text-light); }
+  
   /* Skills */
   .skills { background: var(--blush); }
   .skills-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; max-width: 1100px; margin: 0 auto; }
@@ -85,6 +100,11 @@
   .project-tech span { font-size: 0.8rem; padding: 0.2rem 0.7rem; border-radius: 20px; border: 1px solid #f9a8d4; color: var(--pink-dark); }
   .project-links a { color: var(--pink-dark); font-weight: 600; text-decoration: none; margin-right: 1rem; }
   .project-links a:hover { color: var(--orange); }
+  
+  /* Papers */
+  .papers { background: var(--blush); }
+  .paper-card .project-banner { height: 110px; }
+  .paper-card .status { border-radius: 10px; }
   
   /* Contact */
   .contact { background: var(--gradient-soft); text-align: center; }

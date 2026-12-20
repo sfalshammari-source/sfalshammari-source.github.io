@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
 
@@ -20,8 +20,10 @@
     <ul class="nav-links">
       <li><a href="#home">Home</a></li>
       <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#projects">Projects</a></li>
+      <li><a href="#papers">Papers</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
@@ -46,16 +48,44 @@
   <h2 class="section-title">About me</h2>
   <div class="about-content">
     <div class="about-text">
-      <p>I&rsquo;m a junior Computer Science student in Jeddah, Saudi Arabia. My main interest is artificial intelligence, especially machine learning and natural language processing.</p>
+      <p>I&rsquo;m a junior Computer Science student at Effat University in Jeddah, Saudi Arabia. My main interest is artificial intelligence, especially machine learning and natural language processing.</p>
       <p>I got hooked on tech by asking how apps seem to &ldquo;understand&rdquo; us. Since then I&rsquo;ve been learning the math and programming behind it, with the goal of becoming an AI researcher.</p>
       <p>Outside of class I&rsquo;m exploring research papers, building small experiments, and learning something new every week.</p>
     </div>
     <div class="about-info">
-      <div class="info-item"><i class="fas fa-graduation-cap"></i><span>BSc Computer Science, Junior year</span></div>
+      <div class="info-item"><i class="fas fa-graduation-cap"></i><span>BSc Computer Science, Effat University</span></div>
       <div class="info-item"><i class="fas fa-map-marker-alt"></i><span>Jeddah, Saudi Arabia</span></div>
       <div class="info-item"><i class="fas fa-brain"></i><span>Machine learning, NLP, data science</span></div>
       <div class="info-item"><i class="fas fa-book-open"></i><span>Reading AI research papers</span></div>
     </div>
+  </div>
+</section>
+
+<section id="education" class="education">
+  <h2 class="section-title">Education</h2>
+  <div class="timeline">
+    <div class="edu-item">
+      <h3>Bachelor of Computer Science</h3>
+      <p class="edu-school">Effat University, Engineering Department</p>
+      <p class="edu-date">2024 to present</p>
+    </div>
+    <div class="edu-item">
+      <h3>High school diploma</h3>
+      <p class="edu-school">Alyusr International School</p>
+      <p class="edu-date">Graduated 2023</p>
+    </div>
+  </div>
+  <h3 class="courses-title">Key courses</h3>
+  <div class="courses-grid">
+<div class="course"><span>Principles of Computing</span><small>Fall 2024</small></div>
+<div class="course"><span>Database Systems</span><small>Spring 2025</small></div>
+<div class="course"><span>Advanced Programming</span><small>Spring 2025</small></div>
+<div class="course"><span>Data Structure</span><small>Spring 2025</small></div>
+<div class="course"><span>Object Oriented Programming</span><small>Fall 2025</small></div>
+<div class="course"><span>Web Development</span><small>Fall 2025</small></div>
+<div class="course"><span>Data Sciences</span><small>Fall 2025</small></div>
+<div class="course"><span>Artificial Intelligence</span><small>Fall 2026</small></div>
+<div class="course"><span>Software Engineering</span><small>Fall 2026</small></div>
   </div>
 </section>
 
@@ -85,6 +115,7 @@
 
 <section id="projects" class="projects">
   <h2 class="section-title">My projects</h2>
+  <p class="section-intro">These projects show where I am on my path toward AI research: a personal website to share my work, plus hands-on machine learning and data analysis projects where I practice the fundamentals.</p>
   <div class="projects-grid">
     <div class="project-card">
       <div class="project-banner"><i class="fas fa-globe"></i></div>
@@ -118,12 +149,50 @@
   </div>
 </section>
 
+<section id="papers" class="papers">
+  <h2 class="section-title">Papers</h2>
+  <p class="section-intro">Written work from my courses. It shows how I read research, analyze data, and write about technology.</p>
+  <div class="projects-grid">
+    <div class="project-card paper-card">
+      <div class="project-banner"><i class="fas fa-diagram-project"></i></div>
+      <div class="project-info">
+        <span class="status">Software Engineering, Fall 2026</span>
+        <h3>SkillSwap: Software Requirements Specification</h3>
+        <p>A full requirements document for a peer-to-peer skill-exchange platform. It covers 25 functional and 10 non-functional requirements, use cases, UML models, architecture, database design, a UI prototype, and test cases.</p>
+        <div class="project-tech"><span>Requirements</span><span>UML</span><span>System design</span></div>
+        <div class="project-links"><a href="papers/SkillSwap_SRS.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Read the paper</a></div>
+      </div>
+    </div>
+    <div class="project-card paper-card">
+      <div class="project-banner"><i class="fas fa-heart-pulse"></i></div>
+      <div class="project-info">
+        <span class="status">Technology Ethics</span>
+        <h3>AI in Healthcare: Between Innovation and Human Dignity</h3>
+        <p>A literature review of ten recent studies on how AI in healthcare affects patient privacy, autonomy, fairness, and trust, ending with the case for strong governance.</p>
+        <div class="project-tech"><span>AI ethics</span><span>Literature review</span><span>Healthcare</span></div>
+        <div class="project-links"><a href="papers/AI_in_Healthcare_Ethics.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Read the paper</a></div>
+      </div>
+    </div>
+    <div class="project-card paper-card">
+      <div class="project-banner"><i class="fas fa-film"></i></div>
+      <div class="project-info">
+        <span class="status">Data Sciences, Spring 2026</span>
+        <h3>Netflix Content Analysis</h3>
+        <p>An exploratory analysis of the Netflix Titles dataset in Python, looking at movies versus TV shows, growth over time, top producing countries, and the most common genres.</p>
+        <div class="project-tech"><span>Python</span><span>Data analysis</span><span>Visualization</span></div>
+        <div class="project-links"><a href="papers/Netflix_Content_Analysis.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Read the paper</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="contact" class="contact">
   <h2 class="section-title">Get in touch</h2>
   <div class="contact-content">
     <p>I&rsquo;m looking for internships, research opportunities, and people to learn with.</p>
     <div class="contact-methods">
       <a href="mailto:sadeenfahad39@gmail.com" class="contact-item"><i class="fas fa-envelope"></i><span>sadeenfahad39@gmail.com</span></a>
+      <a href="tel:+966596709845" class="contact-item"><i class="fas fa-phone"></i><span>+966 59 670 9845</span></a>
       <a href="https://github.com/sfalshammari-source" class="contact-item"><i class="fab fa-github"></i><span>GitHub</span></a>
     </div>
   </div>
